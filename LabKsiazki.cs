@@ -4,8 +4,8 @@ namespace LabKsiazki
     {
         public abstract class Ksiazka
         {
-            public string Tytul { get; set; }
-            public string Autor { get; set; }
+            public string Tytul { get; set; } = string.Empty;
+            public string Autor { get; set; } = string.Empty;
             public int RokWydania { get; set; }
             public decimal Cena { get; set; }
             public int IloscStron { get; set; }
@@ -15,7 +15,7 @@ namespace LabKsiazki
         }
         public class Powiesc : Ksiazka
         {
-            public string Gatunek { get; set; } //np. fantasy, kryminał, romans
+            public string Gatunek { get; set; } = string.Empty; //np. fantasy, kryminał, romans
             public bool JestCzesciaSerii { get; set; }
 
             public override void WypiszInformacje()
@@ -30,9 +30,9 @@ namespace LabKsiazki
             }
 
         }
-        public class czasopismo : Ksiazka
+        public class Czasopismo : Ksiazka
         {
-            public string Tematyka { get; set; } //np. naukowe, modowe, sportowe
+            public string Tematyka { get; set; } = string.Empty; //np. naukowe, modowe, sportowe
             public int NumerWydania { get; set; }
             public bool JestToWydanieSpecjalne { get; set; }
 
@@ -50,8 +50,8 @@ namespace LabKsiazki
         }
         public class PodrecznikAkademicki : Ksiazka
         {
-            public string Dziedzina { get; set; } //np. matematyka, historia, biologia
-            public string PoziomTrudnosci { get; set; } //np. podstawowy, średniozaawansowany, zaawansowany
+            public string Dziedzina { get; set; } = string.Empty; //np. matematyka, historia, biologia
+            public string PoziomTrudnosci { get; set; } = string.Empty; //np. podstawowy, średniozaawansowany, zaawansowany
             public bool ZawieraMaterialyOnline { get; set; }
 
             public override void WypiszInformacje()
@@ -79,7 +79,7 @@ namespace LabKsiazki
                 JestCzesciaSerii = true
             };
 
-            czasopismo czasopismo = new czasopismo
+            Czasopismo Czasopismo = new Czasopismo
             {
                 Tytul = "National Geographic",
                 Autor = "Różni autorzy",
@@ -105,7 +105,7 @@ namespace LabKsiazki
 
             // Wypisanie informacji o książkach
             powiesc.WypiszInformacje();
-            czasopismo.WypiszInformacje();
+            Czasopismo.WypiszInformacje();
             podrecznik.WypiszInformacje();
 
             Console.ReadLine();

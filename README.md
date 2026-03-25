@@ -83,3 +83,18 @@ Projekt zrealizowany: zaimplementowano UML-owe relacje w kodzie.
 Zdobyta umiejętność: mapowanie klasy abstrakcyjnej + dziedziczenie + polimorfizm.
 Rekomendacja: w przyszłości zastosować refaktoryzację na moduły (szczególnie oddzielne pliki Ksiazka.cs, Powiesc.cs etc.), i wrzucić obsługę kolekcji (agregacja).
 Dalsze poprawki: menu użytkownika i zapis/odczyt z pliku.
+
+
+8. Technologie
+
+-C# / .NET
+-Platforma: .NET 6.0 lub nowszy
+
+
+
+## Aktualizacja (25.03.2026)
+
+- Naprawiono ostrzeżenia CS8618 dotyczące właściwości typu referencyjnego
+- Dodano inicjalizację właściwości stringowych wartością `string.Empty`
+- Poprawiono nazwę klasy `czasopismo` na `Czasopismo` (zgodnie z konwencją C#)
+
